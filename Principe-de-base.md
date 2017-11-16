@@ -2,10 +2,10 @@
 1. Principe :
 * Jeu de Tower-defense où le joueur jouera le rôle de l'attaquant c'est-à-dire s'occupera des monstres.
 2. Carte
-* La carte sera générer selon un modèle et cela tous les 10 niveaux. Elle sera composé d'une zone de départ où les monstres du joueur apparaîtront, d'un chemin que suivront les monstre du joueur, d'un temple que les monstres devront atteindre afin de faire gagner de l'argent au joueur, d'une zone libre sur laquelle l'IA placera ses tours selon un modèle.
+* La carte sera générée selon un modèle et cela tous les 10 niveaux. Elle sera composée d'une zone de départ où les monstres du joueur apparaîtront, d'un chemin que suivront les monstres du joueur, d'un temple que les monstres devront atteindre afin de faire gagner de l'argent au joueur, d'une zone libre sur laquelle l'IA placera ses tours selon un modèle. (génération procédurale)
 3. Monstre
 * Le joueur devra choisir un certain nombre de monstre à mettre dans une file parmi une liste afin de les envoyer sur la carte.
-* La liste de monstre grandira en fonction du niveau du joueur.
+* La limite à la liste de monstre grandira en fonction du niveau du joueur.
 * Les monstres auront différentes caractéristiques :
   * Un coût en gold.
   * Un nombre de PV.
@@ -18,11 +18,12 @@
 * Les tours seront disposées selon un modèle sur la carte.
 * Au fil des niveaux, celles-ci seront de plus en plus puissante.
 * Les tours disposeront des caractéristiques suivantes :
-  * Nombre de dégâts par seconde.
+  * Nombre de dégâts par attaque.
+  * Nombre d'attaques par seconde
   * Portée.
   * Capacité spéciale(ralentissement, dégât spéciale).
 5. Gold
-* Les golds seront gagnées en atteignant le temple situé "au bout de la carte".
+* Les golds seront gagnés en atteignant le temple situé "au bout de la carte".
 * Elles serviront à acheter de nouveaux monstres, à les améliorer, etc...
 6. Niveau
-* Afin de terminé un niveau, il faut infliger un nombre de dégâts donnés au temple.
+* Afin de terminer un niveau, il faut infliger un nombre de dégâts donnés au temple.
