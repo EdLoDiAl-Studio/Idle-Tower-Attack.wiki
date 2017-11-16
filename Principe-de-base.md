@@ -4,8 +4,8 @@
 2. Carte
 * La carte sera générée selon un modèle et cela tous les 10 niveaux. Elle sera composée d'une zone de départ où les monstres du joueur apparaîtront, d'un chemin que suivront les monstres du joueur, d'un temple que les monstres devront atteindre afin de faire gagner de l'argent au joueur, d'une zone libre sur laquelle l'IA placera ses tours selon un modèle. (génération procédurale)
 3. Monstre
-* Le joueur devra choisir un certain nombre de monstre à mettre dans une file parmi une liste afin de les envoyer sur la carte.
-* La limite à la liste de monstre grandira en fonction du niveau du joueur.
+* Le joueur devra choisir un certain nombre de monstre à mettre dans une vague parmi une liste afin de les envoyer sur la carte.
+* La limite à la vague de monstre grandira en fonction du niveau du joueur.
 * Les monstres auront différentes caractéristiques :
   * Un coût en gold.
   * Un nombre de PV.
@@ -27,3 +27,10 @@
 * Elles serviront à acheter de nouveaux monstres, à les améliorer, etc...
 6. Niveau
 * Afin de terminer un niveau, il faut infliger un nombre de dégâts donnés au temple.
+7. Echec
+* Si tous les monstres de la vague meurent, le joueur est en échec. Ses bâtiments s'activent et il doit recommencer le niveau.
+8. Bâtiments
+* Au début d'une vague, les bâtiments du joueur s'activent. Ils apportent plusieurs effets positifs :
+  * Gain de Gold
+  * Amélioration des monstres (jusqu'au prochain niveau)
+  * Malédiction sur les tours
