@@ -7,17 +7,22 @@
 * Le joueur devra choisir un certain nombre de monstre à mettre dans une file parmi une liste afin de les envoyer sur la carte.
 * La liste de monstre grandira en fonction du niveau du joueur.
 * Les monstres auront différentes caractéristiques :
-  * Un coût en gold
-  * Un nombre de PV
-  * Une vitesse de déplacement
-  * Une rentabilité(le nombre de gold qu'il rapporte en entrant dans le temple)
-  * Une capacité spéciale(Immunité à certaine tours, certains dégâts, le fait d'être unique, points faibles)
+  * Un coût en gold.
+  * Un nombre de PV.
+  * Une vitesse de déplacement.
+  * Une rentabilité(le nombre de gold qu'il rapporte en entrant dans le temple).
+  * Un montant de dégât qu'ils infligeront au temple en l'atteignant.
+  * Une capacité spéciale(Immunité à certaine tours, certains dégâts, le fait d'être unique, points faibles).
+* Certaines de ces caractéristiques seront améliorables.
 4. Tours
 * Les tours seront disposées selon un modèle sur la carte.
 * Au fil des niveaux, celles-ci seront de plus en plus puissante.
 * Les tours disposeront des caractéristiques suivantes :
-  * Nombre de dégâts par seconde
-  * Portée
-  * Capacité spéciale(ralentissement, dégât spéciale)
+  * Nombre de dégâts par seconde.
+  * Portée.
+  * Capacité spéciale(ralentissement, dégât spéciale).
 5. Gold
+* Les golds seront gagnées en atteignant le temple situé "au bout de la carte".
+* Elles serviront à acheter de nouveaux monstres, à les améliorer, etc...
 6. Niveau
+* Afin de terminé un niveau, il faut infliger un nombre de dégâts donnés au temple.
